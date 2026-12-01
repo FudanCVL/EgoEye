@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>EgoEye: Seeing the World through Any Eyes</h1>
+  <h1>Seeing the World through Any Eyes</h1>
   <p><strong>NeurIPS 2026</strong></p>
   <p>
     <a href="https://www.yangfu.site/" target="_blank" rel="noreferrer">Yang Fu</a>
@@ -24,14 +24,14 @@
         <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Models-Hugging%20Face-yellow" alt="Models" />
       </a>
       <a href="https://huggingface.co/datasets/FudanCVL/EgoEye" target="_blank" rel="noreferrer">
-        <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-EgoEye-yellow" alt="Dataset" />
+        <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-Hugging%20Face-yellow" alt="Dataset" />
       </a>
       <a href="https://huggingface.co/datasets/FudanCVL/EgoEval" target="_blank" rel="noreferrer">
         <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Benchmark-EgoEval-orange" alt="Benchmark" />
       </a>
     </h4>
   </div>
-  EgoEye generates first-person (egocentric) videos from third-person (exocentric) videos.
+  <strong>Seeing the World through Any Eyes</strong> generates first-person (egocentric) videos from third-person (exocentric) videos.
   <br />
   For more visual results, check out our <a href="https://henghuiding.com/EgoEye/" target="_blank" rel="noreferrer">project page</a>.
 </div>
@@ -40,7 +40,7 @@
 
 ## Result
 
-<img src="assets/Teaser.gif" alt="Input third-person videos and EgoEye-generated first-person videos" width="100%" />
+<img src="assets/Teaser.gif" alt="Input third-person videos and generated first-person videos" width="100%" />
 
 ## Quick Start
 
@@ -81,8 +81,8 @@
 Please consider to cite:
 
 ```bibtex
-@inproceedings{fu2026egoeye,
-  title={{EgoEye}: Seeing the World through Any Eyes},
+@inproceedings{fu2026seeing,
+  title={Seeing the World through Any Eyes},
   author={Fu, Yang and Wang, Jianqin and Li, Xiangtai and Ding, Henghui},
   booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
   year={2026}
